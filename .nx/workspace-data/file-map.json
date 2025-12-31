@@ -1,0 +1,323 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.6.10",
+  "pathMappings": {
+    "@sample/shared": [
+      "libs/shared/src/index.ts"
+    ],
+    "@sample/shared/data-access": [
+      "libs/shared/data-access/src/index.ts"
+    ],
+    "@sample/shared/ui": [
+      "libs/shared/ui/src/index.ts"
+    ],
+    "@sample/core": [
+      "libs/core/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "package-lock.json",
+        "hash": "17479457513853951330"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "13120472690582997570"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "4297636555984097620"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "15681209274824440760"
+      },
+      {
+        "file": "nx.json",
+        "hash": "12840943421655512236"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "2711181390552304555"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "1725249575702588828"
+      },
+      {
+        "file": ".eslintrc.json",
+        "hash": "13747010344719918160"
+      },
+      {
+        "file": ".editorconfig",
+        "hash": "13515838916630610210"
+      },
+      {
+        "file": "package.json",
+        "hash": "3199696449184178787"
+      }
+    ],
+    "projectFileMap": {
+      "shared-data-access": [
+        {
+          "file": "libs/shared/data-access/jest.config.ts",
+          "hash": "16144144360418578735"
+        },
+        {
+          "file": "libs/shared/data-access/project.json",
+          "hash": "838281761902208036"
+        },
+        {
+          "file": "libs/shared/data-access/src/index.ts",
+          "hash": "11213503553549922271"
+        },
+        {
+          "file": "libs/shared/data-access/src/lib/services/api.service.ts",
+          "hash": "3430919159094544643",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs",
+            "shared"
+          ]
+        },
+        {
+          "file": "libs/shared/data-access/src/test-setup.ts",
+          "hash": "1534194350966402369",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "libs/shared/data-access/tsconfig.json",
+          "hash": "2470221274928665827"
+        },
+        {
+          "file": "libs/shared/data-access/tsconfig.lib.json",
+          "hash": "7405468277458109889"
+        },
+        {
+          "file": "libs/shared/data-access/tsconfig.spec.json",
+          "hash": "14784763979728163367"
+        }
+      ],
+      "shared": [
+        {
+          "file": "libs/shared/jest.config.ts",
+          "hash": "6448504713931235714"
+        },
+        {
+          "file": "libs/shared/project.json",
+          "hash": "4923691548214930739"
+        },
+        {
+          "file": "libs/shared/src/index.ts",
+          "hash": "10583734119995682011"
+        },
+        {
+          "file": "libs/shared/src/lib/models/index.ts",
+          "hash": "13542542759347534540"
+        },
+        {
+          "file": "libs/shared/src/lib/utils/index.ts",
+          "hash": "10816127648845484362"
+        },
+        {
+          "file": "libs/shared/tsconfig.json",
+          "hash": "17168872038267592663"
+        },
+        {
+          "file": "libs/shared/tsconfig.lib.json",
+          "hash": "11613158885765288684"
+        },
+        {
+          "file": "libs/shared/tsconfig.spec.json",
+          "hash": "10795727303595097635"
+        }
+      ],
+      "admin-app": [
+        {
+          "file": "apps/admin-app/jest.config.ts",
+          "hash": "4008661293447754283"
+        },
+        {
+          "file": "apps/admin-app/project.json",
+          "hash": "6237561418363523748"
+        },
+        {
+          "file": "apps/admin-app/src/app/app.component.ts",
+          "hash": "11206078849930292613",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/app/app.routes.ts",
+          "hash": "18178006740420444203",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/app/features/dashboard/dashboard.component.ts",
+          "hash": "8224705110156633084",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/app/features/settings/settings.component.ts",
+          "hash": "4118906316259176473",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/app/features/users/users.component.ts",
+          "hash": "11276402066573788698",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/favicon.ico",
+          "hash": "6920721039303336624"
+        },
+        {
+          "file": "apps/admin-app/src/index.html",
+          "hash": "1074791496864102876"
+        },
+        {
+          "file": "apps/admin-app/src/main.ts",
+          "hash": "15268547483382432384",
+          "deps": [
+            "npm:@angular/platform-browser",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/admin-app/src/styles.css",
+          "hash": "2451767622374333444"
+        },
+        {
+          "file": "apps/admin-app/src/test-setup.ts",
+          "hash": "1534194350966402369",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "apps/admin-app/tsconfig.app.json",
+          "hash": "5924902648806646382"
+        },
+        {
+          "file": "apps/admin-app/tsconfig.json",
+          "hash": "6062486850369445006"
+        },
+        {
+          "file": "apps/admin-app/tsconfig.spec.json",
+          "hash": "10795727303595097635"
+        }
+      ],
+      "customer-app": [
+        {
+          "file": "apps/customer-app/jest.config.ts",
+          "hash": "15665133441835719506"
+        },
+        {
+          "file": "apps/customer-app/project.json",
+          "hash": "13105006176738872841"
+        },
+        {
+          "file": "apps/customer-app/src/app/app.component.ts",
+          "hash": "7631099282198051485",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/app/app.routes.ts",
+          "hash": "964329461674704384",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/app/features/cart/cart.component.ts",
+          "hash": "17825704799024958806",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/app/features/home/home.component.ts",
+          "hash": "18425528868552834806",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/app/features/products/products.component.ts",
+          "hash": "6661521330354872808",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/favicon.ico",
+          "hash": "6920721039303336624"
+        },
+        {
+          "file": "apps/customer-app/src/index.html",
+          "hash": "4867726533795325374"
+        },
+        {
+          "file": "apps/customer-app/src/main.ts",
+          "hash": "15268547483382432384",
+          "deps": [
+            "npm:@angular/platform-browser",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/customer-app/src/styles.css",
+          "hash": "2451767622374333444"
+        },
+        {
+          "file": "apps/customer-app/src/test-setup.ts",
+          "hash": "1534194350966402369",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "apps/customer-app/tsconfig.app.json",
+          "hash": "5924902648806646382"
+        },
+        {
+          "file": "apps/customer-app/tsconfig.json",
+          "hash": "6062486850369445006"
+        },
+        {
+          "file": "apps/customer-app/tsconfig.spec.json",
+          "hash": "10795727303595097635"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "17349808757607923905"
+}
